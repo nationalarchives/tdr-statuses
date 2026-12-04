@@ -4,7 +4,7 @@ object Dependencies {
   private val circeVersion = "0.14.17"
 
   private val testContainersVersion = "0.44.1"
-  private val awsVersion = "2.59.14"
+  private val awsVersion = "2.59.16"
   private val doobieVersion = "1.0.0-RC11"
 
   lazy val awsApacheClient = "software.amazon.awssdk" % "apache-client" % awsVersion
@@ -27,8 +27,8 @@ object Dependencies {
   lazy val generatedGraphql = "uk.gov.nationalarchives" %% "tdr-generated-graphql" % "0.0.500"
   lazy val authUtils = "uk.gov.nationalarchives" %% "tdr-auth-utils" % "0.0.310"
   lazy val typesafeConfig = "com.typesafe" % "config" % "1.4.10"
-  lazy val tdrStatuses = "uk.gov.nationalarchives" %% "tdr-statuses" % "0.0.57"
-  lazy val objectKeyContext = "uk.gov.nationalarchives" %% "tdr-object-key-context" % "0.0.57"
+  lazy val tdrStatuses = "uk.gov.nationalarchives" %% "tdr-statuses" % "0.0.59"
+  lazy val objectKeyContext = "uk.gov.nationalarchives" %% "tdr-object-key-context" % "0.0.59"
   lazy val catsEffectTesting = "org.typelevel" %% "cats-effect-testing-scalatest" % "1.8.0"
   lazy val log4cats = "org.typelevel" %% "log4cats-slf4j" % "2.8.0"
   lazy val slf4jSimple = "org.slf4j" % "slf4j-simple" % "2.0.20"
