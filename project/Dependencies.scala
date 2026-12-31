@@ -4,7 +4,7 @@ object Dependencies {
   private val circeVersion = "0.14.17"
 
   private val testContainersVersion = "0.44.1"
-  private val awsVersion = "2.61.7"
+  private val awsVersion = "2.61.10"
   private val doobieVersion = "1.0.0-RC11"
 
   lazy val awsApacheClient = "software.amazon.awssdk" % "apache-client" % awsVersion
@@ -22,7 +22,7 @@ object Dependencies {
   lazy val mockito = "org.mockito" %% "mockito-scala" % "2.2.5"
   lazy val wiremock = "com.github.tomakehurst" % "wiremock" % "3.0.1"
   lazy val metadataSchema =  "uk.gov.nationalarchives" %% "da-metadata-schema" % "0.0.158"
-  lazy val catsEffect = "org.typelevel" %% "cats-effect" % "3.7.1"
+  lazy val catsEffect = "org.typelevel" %% "cats-effect" % "3.7.2"
   lazy val graphqlClient = "uk.gov.nationalarchives" %% "tdr-graphql-client" % "0.0.309"
   lazy val generatedGraphql = "uk.gov.nationalarchives" %% "tdr-generated-graphql" % "0.0.503"
   lazy val authUtils = "uk.gov.nationalarchives" %% "tdr-auth-utils" % "0.0.312"
